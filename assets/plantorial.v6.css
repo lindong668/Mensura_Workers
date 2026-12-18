@@ -268,3 +268,9 @@ a.pm-card:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; 
   .pm-hero, .pm-toc { background: #fff; }
   a { color: var(--ink); }
 }
+
+/* data tables in guides (2026-12-18) */
+.pm-article table,.pm-main table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.95em}
+.pm-article th,.pm-article td,.pm-main th,.pm-main td{border:1px solid #d8e2d5;padding:.5rem .6rem;text-align:left;vertical-align:top}
+.pm-article th,.pm-main th{background:#eef5ea}
+@media(max-width:640px){.pm-article table,.pm-main table{display:block;overflow-x:auto}}

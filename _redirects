@@ -2,3 +2,8 @@
 /zh-tw/* /:splat 301
 /zh-cn / 301
 /zh-tw / 301
+/category/date-time /category/care-basics/ 301
+/pages/terms.html /terms-of-use/ 301
+/pages/privacy.html /privacy-policy/ 301
+/pages/about.html /about/ 301
+/pages/contact.html /contact/ 301
